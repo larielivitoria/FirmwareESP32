@@ -27,3 +27,5 @@ logs de execução em tempo real. Para a telemetria, utiliza-se a biblioteca nat
 network (modo estação) para conexão à rede sem fio e o protocolo MQTT para
 publicar os dados do sensor DHT22 (pino GPIO 4) nos feeds da plataforma em
 nuvem Adafruit IO.
+
+📌 Publicação sobre a Estaçao no Linkedin: https://lnkd.in/p/d8DhgdJQ
